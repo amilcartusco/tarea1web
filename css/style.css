@@ -1,0 +1,51 @@
+*{
+    padding: opx; margin: 0px; border: 0px;
+}
+.c1{
+    background-color: red;
+    padding: 10px;
+    margin: 10px;
+}
+.c2{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+}
+.c3{
+    background-color: red;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    text-size-adjust: 30px;
+}
+.c01{
+    background-color: pink;
+}
+.c02{
+    background-color: orange;
+    padding: 20px;
+}
+.c03{
+    background-color: white;
+    padding: 20px;
+}
+.c04{
+    background-color: white;
+    padding: 20px;
+
+}
+.c05{
+    background-color: hotpink;
+    padding: 20px;
+
+}
+.c06{
+    background-color: lightblue;
+    padding: 5px;
+
+}
+.c07{
+    background-color: fuchsia;
+    padding: 20px;
+
+}
